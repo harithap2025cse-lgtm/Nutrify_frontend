@@ -1,2 +1,0 @@
-import { ArrowUpRight, Flame } from 'lucide-react'
-export default function FoodCard({ food, onSelect }) { return <button className="food-card" onClick={() => onSelect?.(food)}><div className="food-photo">{food.image ? <img src={food.image} alt={food.name}/> : <span>🥗</span>}<span className="food-tag">{food.category}</span><span className="food-arrow"><ArrowUpRight size={17}/></span></div><div className="food-card-info"><div><h3>{food.name}</h3><p>{food.foodType || 'Food'}</p></div><strong><Flame size={14}/>{food.calories} <small>kcal</small></strong></div></button> }
